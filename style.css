@@ -1,0 +1,102 @@
+/* la police; taille, couleur de fond, couleur et opocité du body */
+.body{
+    font-family: "robotto", serif;
+    font-size: 13px;
+    background-color: #F0F3F4; 
+    color: #212529;
+    /* opacity: 0.8; */
+}
+/* couleur de fond du navbar et du pied de page */
+.navbar, footer{
+   background-color: #006F87;
+}
+/* couleur des liens du navbar */
+nav a{
+    color: white;
+}
+/* marge d'en bas pour mes sections et sous sections */
+#accueil, #produits, #nouveaute, #porter, #hijab{
+    margin-bottom: 30px;
+}
+/* image de fond , alignement du texte pour ma section d'accueeil... */
+#accueil{
+    /* padding-top: 50px; */
+    background-image: url('imgs/image.webp');
+    text-align: center;
+    padding: 340px;
+}
+/* coleur et alignement du texte et marge de h2 */
+h2{
+    color: #213448;
+    /* color: #F8F9FA; */
+    margin: 10px;
+    text-align: center;
+}
+.prix{
+    color: #006F87;
+}
+/* couleur de fond pour mes classes card du sous section nouveauté */
+#nouveaute .card{
+    background-color: beige;
+}
+/* couleur de fond pour mes classes card du sous section porter */
+#porter .card{
+    background-color: rgb(202, 159, 77);
+}
+/* couleur de fond pour mes classes card du sous section hijab */
+#hijab .card{
+    background-color: #eb7a91;
+}
+/* couleur de fond, du texte, border radius et alignement pour la classe btn */
+.btn{
+    display: flex;
+    justify-content: center;
+    background-color: #006F87;
+    color: #F8F9FA;
+    border-radius: 10px;
+}
+.btn1{
+    border-radius: 100px;
+    padding: 5px;
+    background-color: #eb7a91;
+    color: #F8F9FA;
+    text-decoration: none;
+    margin: 10px;
+}
+/* transition et couleur texte de la classe btn1 au survol */
+.btn1:hover{
+    color: black;
+    transition: 0.3s;
+}
+/* alignement et espace entre les elements de classe social-icons */
+.social-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+/* padding du pied de page */
+footer{
+    padding: 40px;
+}
+/* mettre les elements de la classe auth à la fin de la ligne */
+.auth{
+    display: flex;
+    justify-content:flex-end;
+}
+/* css adapté au media screen */
+@media screen and (min-width:540px) and (max-width: 768px)  {
+    #accueil{
+        padding: 150px;  
+    }
+    footer{
+        padding: 6px;
+    }
+    
+}
+@media screen and (max-width:539px) {
+   #accueil{
+        padding: 60px ; 
+        justify-content: center; 
+    } 
+}
